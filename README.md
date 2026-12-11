@@ -307,5 +307,3 @@ For every empty cell the computer places its mark, simulates every possible repl
 ## Authors
 
 Course: Object-Oriented Programming. Project 3: Tic-Tac-Toe (X-O).
-
-Add the names of the team members here before submitting.
