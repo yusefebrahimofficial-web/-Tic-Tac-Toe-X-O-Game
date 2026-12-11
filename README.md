@@ -303,7 +303,3 @@ For every empty cell the computer places its mark, simulates every possible repl
 
 - UML class diagram: see the PlantUML source and exported image delivered with the project.
 - Minimax explanation: see the report.
-
-## Authors
-
-Course: Object-Oriented Programming. Project 3: Tic-Tac-Toe (X-O).
